@@ -1,0 +1,12 @@
+{
+  "name": "location-gate-hap-assets",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build:assets": "node scripts/build-assets.mjs",
+    "test": "node --test",
+    "test:stub": "node scripts/run-stub-tests.mjs"
+  },
+  "devDependencies": { "esbuild": "0.25.12" }
+}

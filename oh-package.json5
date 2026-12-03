@@ -1,0 +1,8 @@
+{
+  "modelVersion": "26.0.0",
+  "name": "location_gate_hap",
+  "version": "1.0.0",
+  "description": "Offline location precision lab for HarmonyOS",
+  "dependencies": {},
+  "devDependencies": {}
+}
